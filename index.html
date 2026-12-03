@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jessie Tyler — Rates &amp; Private Reservations | Tysons Corner, VA</title>
+  <meta name="description" content="Private concierge, companionship rates, and confidential reservation inquiry for Jessie Tyler in Tysons Corner, Virginia and the Washington D.C. Metro area." />
+
+  <!-- Google Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=1.0" />
+</head>
+<body>
+
+  <!-- Floating Success Toast Notification -->
+  <div id="toast-success" class="toast-success-badge" role="alert" aria-live="assertive">
+    <span class="toast-icon" aria-hidden="true">✓</span>
+    <span>Reservation Request Sent Successfully!</span>
+  </div>
+
+  <!-- 01. Top Status Bar -->
+  <aside class="top-status-bar" aria-label="Availability Status">
+    <div class="container top-bar-content">
+      <div class="location-indicator">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Now Available: <strong>Tysons Corner, VA • Northern Virginia &amp; Washington D.C. Metro</strong></span>
+      </div>
+      <div class="top-bar-links">
+        <a href="#rates">Rates</a>
+        <a href="#booking">Reservation Form</a>
+        <a href="mailto:bookjennifermodel@proton.me">bookjennifermodel@proton.me</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 02. Minimal Header -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#" class="brand-wrap">
+        <span class="brand-title">JESSIE TYLER</span>
+        <span class="brand-subtitle">TYSONS CORNER • VIRGINIA</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+        <a href="#rates" class="nav-link">Rates</a>
+        <a href="#booking" class="nav-link">Reservation Form</a>
+        <a href="#booking" class="btn btn-gold btn-sm">Reserve Now</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 03. COMPACT TYPOGRAPHIC INTRO (NO IMAGES) -->
+    <section class="intro-banner">
+      <div class="container intro-content">
+        <div class="eyebrow-pill">
+          <span>Tysons Corner, VA</span>
+          <span class="sep">•</span>
+          <span>Private Concierge</span>
+        </div>
+
+        <h1 class="intro-title">
+          JESSIE TYLER
+          <em>Rates &amp; Private Reservations</em>
+        </h1>
+
+        <p class="intro-lead">
+          Discreet Tysons Corner incalls, five-star Northern Virginia &amp; Washington D.C. hotel outcalls, and bespoke travel arrangements. Review rates below and submit a confidential reservation request.
+        </p>
+
+        <div class="intro-actions">
+          <a href="#rates" class="btn btn-gold">View Rates</a>
+          <a href="#booking" class="btn btn-outline">Go to Reservation Form</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. RATES SECTION -->
+    <section class="section rates-section" id="rates">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Tysons Corner &amp; D.C. Metro</span>
+          <h2 class="section-title">Private <em>Rates</em></h2>
+          <p class="section-desc">
+            Select your preferred time together below to pre-fill the reservation form. Private Tysons Corner incall or five-star hotel outcall available.
+          </p>
+        </div>
+
+        <div class="rates-grid">
+          <!-- 1 Hour -->
+          <article class="rate-card">
+            <div class="rate-top">
+              <span class="rate-tag">Incall / Outcall</span>
+              <h3 class="rate-duration">1 Hour</h3>
+              <div class="rate-price">$1,400</div>
+            </div>
+            <ul class="rate-features">
+              <li>Private Tysons Corner residence incall</li>
+              <li>Discreet 5-star hotel outcall (Tysons / D.C. Metro)</li>
+              <li>Unhurried, relaxed private engagement</li>
+              <li>Complimentary chilled refreshments</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline btn-full select-rate-btn" data-rate="1 Hour ($1,400)">
+              Select 1 Hour
+            </a>
+          </article>
+
+          <!-- 2 Hours (Featured) -->
+          <article class="rate-card featured">
+            <span class="featured-ribbon">Most Requested</span>
+            <div class="rate-top">
+              <span class="rate-tag">Extended Experience</span>
+              <h3 class="rate-duration">2 Hours</h3>
+              <div class="rate-price">$2,800</div>
+            </div>
+            <ul class="rate-features">
+              <li>Unrushed, deeply attentive time together</li>
+              <li>Private Tysons Corner incall or luxury hotel outcall</li>
+              <li>Ideal for relaxed conversation &amp; connection</li>
+              <li>Complimentary champagne or wine</li>
+            </ul>
+            <a href="#booking" class="btn btn-gold btn-full select-rate-btn" data-rate="2 Hours ($2,800)">
+              Select 2 Hours
+            </a>
+          </article>
+
+          <!-- Dinner Date & Evening -->
+          <article class="rate-card">
+            <div class="rate-top">
+              <span class="rate-tag">Up to 4 Hours</span>
+              <h3 class="rate-duration">Dinner Date &amp; Evening</h3>
+              <div class="rate-price">$5,000</div>
+            </div>
+            <ul class="rate-features">
+              <li>Fine dining in Tysons Corner, McLean, or Georgetown</li>
+              <li>Seamless transition to private evening relaxation</li>
+              <li>Cocktail or formal evening attire</li>
+              <li>Up to 4 unhurried hours together</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline btn-full select-rate-btn" data-rate="Dinner Date & Evening ($5,000)">
+              Select Dinner Date
+            </a>
+          </article>
+
+          <!-- 12 Hours Overnight -->
+          <article class="rate-card">
+            <div class="rate-top">
+              <span class="rate-tag">Full Night</span>
+              <h3 class="rate-duration">12 Hours Overnight</h3>
+              <div class="rate-price">$10,000</div>
+            </div>
+            <ul class="rate-features">
+              <li>Full 12-hour overnight luxury arrangement</li>
+              <li>Evening dinner, unhurried night &amp; morning coffee</li>
+              <li>Tysons Corner suite or five-star D.C. hotel</li>
+              <li>Complete discretion and personal attention</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline btn-full select-rate-btn" data-rate="12 Hours Overnight ($10,000)">
+              Select Overnight
+            </a>
+          </article>
+
+          <!-- Fly Me To You -->
+          <article class="rate-card rate-card-custom">
+            <span class="featured-ribbon ribbon-subtle">Custom Travel</span>
+            <div class="rate-top">
+              <span class="rate-tag">Domestic &amp; International</span>
+              <h3 class="rate-duration">Fly Me To You (FMTY)</h3>
+              <div class="rate-price rate-price-text">Direct Inquiry</div>
+            </div>
+            <ul class="rate-features">
+              <li>Multi-day destination &amp; executive travel</li>
+              <li>Domestic &amp; international itineraries available</li>
+              <li>First-class flight &amp; luxury suite coordination</li>
+              <li>Inquire via form for tailored arrangements</li>
+            </ul>
+            <a href="#booking" class="btn btn-gold btn-full select-rate-btn" data-rate="Fly Me To You (FMTY — Custom Inquiry)">
+              Inquire About Travel
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. CONFIDENTIAL RESERVATION FORM -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="booking-form-wrap">
+          <div class="section-header" style="margin-bottom: 1.5rem;">
+            <span class="section-eyebrow">Tysons Corner, VA</span>
+            <h2 class="section-title">Confidential <em>Reservation</em></h2>
+            <p class="section-desc">
+              Please complete all required fields below to request an appointment in Tysons Corner or the Washington D.C. Metro area. All inquiries remain strictly confidential.
+            </p>
+          </div>
+
+          <div class="direct-concierge-note">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>
+              Direct Inquiries: <a href="mailto:bookjennifermodel@proton.me">bookjennifermodel@proton.me</a>
+            </span>
+          </div>
+
+          <form id="main-booking-form" class="editorial-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <!-- Web3Forms Configuration (Replace access_key or configure .env.local) -->
+            <input type="hidden" name="access_key" id="web3forms-access-key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" id="booking-form-subject" value="New Reservation Inquiry — Jessie Tyler (Tysons Corner, VA)" />
+            <input type="hidden" name="from_name" value="Jessie Tyler Private Concierge" />
+            <input type="hidden" name="concierge_email" value="bookjennifermodel@proton.me" />
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <!-- Group 01: Personal Information -->
+            <div class="form-group-header">
+              <span>01</span>
+              <h4>Personal Information</h4>
+            </div>
+
+            <div class="form-row cols-3">
+              <div class="field-wrap">
+                <label for="bf-first">First Name *</label>
+                <input type="text" id="bf-first" name="first_name" placeholder="First name*" required />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-last">Last Name *</label>
+                <input type="text" id="bf-last" name="last_name" placeholder="Last name*" required />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-email">Email Address *</label>
+                <input type="email" id="bf-email" name="email" placeholder="name@domain.com*" required />
+              </div>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-city">Home City, State</label>
+                <input type="text" id="bf-city" name="home_city" placeholder="e.g. Tysons Corner, VA or McLean, VA" />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-phone">Phone Number *</label>
+                <input type="tel" id="bf-phone" name="phone" placeholder="Mobile / Signal*" required />
+              </div>
+            </div>
+
+            <!-- Group 02: Appointment Details -->
+            <div class="form-group-header">
+              <span>02</span>
+              <h4>Appointment Details</h4>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-date">Preferred Date *</label>
+                <input type="date" id="bf-date" name="preferred_date" required />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-time">Preferred Time *</label>
+                <input type="text" id="bf-time" name="preferred_time" placeholder="e.g. 7:30 PM*" required />
+              </div>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-duration">Time Together (Rate) *</label>
+                <select id="bf-duration" name="duration" required>
+                  <option value="">Select Rate / Duration</option>
+                  <option value="1 Hour ($1,400)">1 Hour ($1,400)</option>
+                  <option value="2 Hours ($2,800)">2 Hours ($2,800) — Most Requested</option>
+                  <option value="Dinner Date & Evening ($5,000)">Dinner Date &amp; Evening ($5,000)</option>
+                  <option value="12 Hours Overnight ($10,000)">12 Hours Overnight ($10,000)</option>
+                  <option value="Fly Me To You (FMTY — Custom Inquiry)">Fly Me To You (FMTY — Custom Inquiry)</option>
+                </select>
+              </div>
+              <div class="field-wrap">
+                <label for="bf-location-type">Meeting Type *</label>
+                <select id="bf-location-type" name="location_type" required>
+                  <option value="">Select Incall / Outcall</option>
+                  <option value="Incall — Tysons Corner, VA">Incall — Tysons Corner, VA</option>
+                  <option value="Outcall — Tysons Corner / McLean Hotel">Outcall — Tysons Corner / McLean Hotel</option>
+                  <option value="Outcall — Washington D.C. / Arlington Hotel">Outcall — Washington D.C. / Arlington Hotel</option>
+                  <option value="Fly Me To You (FMTY)">Fly Me To You (FMTY)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-meet-city">Hotel / Specific Area</label>
+                <input type="text" id="bf-meet-city" name="meet_location" placeholder="e.g. Ritz-Carlton Tysons Corner or Incall" />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-payment-method">Preferred Payment Method *</label>
+                <select id="bf-payment-method" name="payment_method" required>
+                  <option value="">Select Payment Method</option>
+                  <option value="Bank Transfer / Zelle / Wire">Bank Transfer (Zelle / Wire)</option>
+                  <option value="Chime">Chime</option>
+                  <option value="Crypto (BTC / USDT)">Crypto (BTC / USDT)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row cols-1">
+              <div class="field-wrap">
+                <label for="bf-comments">Notes &amp; Special Requests</label>
+                <textarea id="bf-comments" name="comments" rows="3" placeholder="Preferred attire, dining plans, or any additional details..."></textarea>
+              </div>
+            </div>
+
+            <!-- Group 03: Screening Verification -->
+            <div class="form-group-header">
+              <span>03</span>
+              <h4>Screening &amp; Verification</h4>
+            </div>
+
+            <div class="screening-radio-grid">
+              <label class="screening-option active">
+                <input type="radio" name="screening_method" value="Companion References" checked />
+                <span class="screening-title">References</span>
+                <span class="screening-desc">Provide 1–2 verifiable references.</span>
+              </label>
+
+              <label class="screening-option">
+                <input type="radio" name="screening_method" value="Employment / LinkedIn" />
+                <span class="screening-title">Professional Profile</span>
+                <span class="screening-desc">LinkedIn or verifiable corporate directory.</span>
+              </label>
+
+              <label class="screening-option">
+                <input type="radio" name="screening_method" value="Past Meeting" />
+                <span class="screening-title">Returning Guest</span>
+                <span class="screening-desc">We have met previously.</span>
+              </label>
+
+              <label class="screening-option">
+                <input type="radio" name="screening_method" value="Other Verification" />
+                <span class="screening-title">Other Screening</span>
+                <span class="screening-desc">Alternative discreet verification.</span>
+              </label>
+            </div>
+
+            <!-- Conditional Screening Panels -->
+            <div id="cond-refs" class="conditional-panel active">
+              <div class="form-row cols-2">
+                <div class="field-wrap">
+                  <label for="ref1-name">Reference 1: Name / Handle</label>
+                  <input type="text" id="ref1-name" name="ref1_name" placeholder="Name or website" />
+                </div>
+                <div class="field-wrap">
+                  <label for="ref1-contact">Reference 1: Contact Email</label>
+                  <input type="text" id="ref1-contact" name="ref1_contact" placeholder="Contact email" />
+                </div>
+              </div>
+              <div class="form-row cols-2">
+                <div class="field-wrap">
+                  <label for="ref2-name">Reference 2: Name / Handle (Optional)</label>
+                  <input type="text" id="ref2-name" name="ref2_name" placeholder="Name or website" />
+                </div>
+                <div class="field-wrap">
+                  <label for="ref2-contact">Reference 2: Contact Email (Optional)</label>
+                  <input type="text" id="ref2-contact" name="ref2_contact" placeholder="Contact email" />
+                </div>
+              </div>
+            </div>
+
+            <div id="cond-prof" class="conditional-panel">
+              <div class="form-row cols-2">
+                <div class="field-wrap">
+                  <label for="prof-link">LinkedIn / Company Profile URL</label>
+                  <input type="text" id="prof-link" name="professional_profile" placeholder="https://linkedin.com/in/..." />
+                </div>
+                <div class="field-wrap">
+                  <label for="prof-email">Work Email (Optional)</label>
+                  <input type="email" id="prof-email" name="work_email" placeholder="you@company.com" />
+                </div>
+              </div>
+            </div>
+
+            <div id="cond-past" class="conditional-panel">
+              <div class="field-wrap">
+                <label for="past-meeting">Previous Meeting Details</label>
+                <input type="text" id="past-meeting" name="past_meeting" placeholder="Approximate date and city of our prior meeting" />
+              </div>
+            </div>
+
+            <div id="cond-other" class="conditional-panel">
+              <div class="field-wrap">
+                <label for="other-screen">Alternative Verification Details</label>
+                <input type="text" id="other-screen" name="other_screening" placeholder="Please share how you prefer to complete screening" />
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" id="booking-submit-btn" class="btn btn-gold btn-full">
+                Submit Confidential Reservation
+              </button>
+            </div>
+
+            <div id="booking-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <!-- Direct Concierge Card -->
+          <div class="direct-vip-card">
+            <span class="vip-label">DIRECT CONCIERGE EMAIL</span>
+            <h4>Prefer Direct Email?</h4>
+            <p>
+              For urgent Tysons Corner inquiries, custom FMTY travel coordination, or screening attachments:
+            </p>
+            <a href="mailto:bookjennifermodel@proton.me" class="vip-email-link">bookjennifermodel@proton.me ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 06. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand">
+        <span class="footer-logo">JESSIE TYLER</span>
+        <span class="footer-tagline">TYSONS CORNER, VA • NORTHERN VIRGINIA • WASHINGTON D.C. METRO</span>
+        <a href="mailto:bookjennifermodel@proton.me" class="footer-email">bookjennifermodel@proton.me</a>
+      </div>
+      <p class="footer-copy">
+        &copy; 2026 Jessie Tyler. All Rights Reserved. Private Inquiries &amp; Reservations.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=1.0"></script>
+</body>
+</html>
